@@ -15,7 +15,7 @@ Book Tracker is an api for users to store reviews of books and track the books t
 * ISBNdb API key - [ISBNdb](https://isbndb.com/isbndb-api-documentation-v2#description/introduction)- ISBNdb is a paid service. Application will not run without API key
 
 ## Setup
-1. Clone Repo [BookTrackerApi](https://github.com/reaganmwnh/BookTrackerApi) and [BookTrackerSchema](https://github.com/reaganmwnh/BookTrackerSchema)
+1. Clone Repo
 2. Create the db - publish Book Tracker Schema to your localhost, make sure the db is named BookTracker
 3. Set API key - from the API folder run ```dotnet user-secrets set "IsbnApi:ApiKey" "<your-key>"``` (My key is not in the repo)
 4. Run the project ```dotnet run --launch-profile https``` API listens on https://localhost:7211 & http://localhost:5091 from `launchSettings.json`
