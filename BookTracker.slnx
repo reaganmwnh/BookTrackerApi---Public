@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/Tests/">
+    <Project Path="Tests/BookTracker.Tests/BookTracker.Tests.csproj" />
+  </Folder>
+  <Project Path="BookTracker.csproj" />
+</Solution>
